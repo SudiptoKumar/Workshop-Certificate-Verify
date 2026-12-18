@@ -1,6 +1,31 @@
-# Finance Club PSTU — Certificate Verification
+<div align="center">
 
-This is the production Vercel verification frontend for WORKSHOP Automation.
+<img src=".github/assets/logo.jpg" alt="Certificate Verification logo" width="112" height="112" />
+
+# Certificate Verification
+
+**Finance Club PSTU — verify a workshop certificate in seconds.**
+
+Enter the ID printed on a workshop certificate to confirm it was really issued. Production verification frontend for WORKSHOP Automation.
+
+[![Live](https://img.shields.io/badge/Live-financeclubpstu.vercel.app-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://financeclubpstu.vercel.app/verify)
+[![Finance%20Club%20PSTU](https://img.shields.io/badge/Finance%20Club%20PSTU-111111?style=for-the-badge)](#tech-stack)
+
+**[Open Certificate Verification](https://financeclubpstu.vercel.app/verify)**
+
+</div>
+
+## Screenshots
+
+<div align="center">
+
+<img src=".github/assets/screenshot-desktop.jpg" alt="Certificate Verification desktop screenshot" width="820" />
+
+| Phone |
+| :---: |
+| <img src=".github/assets/screenshot-phone.jpg" alt="Certificate Verification phone screenshot" width="300" /> |
+
+</div>
 
 ## Current Apps Script backend
 
@@ -159,3 +184,22 @@ No `WORKSHOP_WEB_APP_URL` environment variable is required in this release. Keep
 ```text
 https://financeclubpstu.vercel.app/verify
 ```
+
+## Privacy and safety
+
+- Only the certificate ID you enter is sent for verification.
+- The browser talks to the Vercel API, never directly to Apps Script.
+
+## Tech stack
+
+| Layer | Technology |
+| --- | --- |
+| Frontend | Static verification page on Vercel |
+| API | Vercel serverless verify-api |
+| Backend | Google Apps Script + WORKSHOP Certificates sheet |
+
+## Author
+
+**Sudipto Kumar (Karn)**
+
+[Portfolio](https://sudiptokumar.vercel.app) · [GitHub](https://github.com/SudiptoKumar) · [LinkedIn](https://www.linkedin.com/in/sudipto-kumar) · [Support](https://buymeacoffee.com/sudiptokumar)
