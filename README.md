@@ -15,6 +15,14 @@ Enter the ID printed on a workshop certificate to confirm it was really issued. 
 
 </div>
 
+
+## Features
+
+- **Instant check** — enter a certificate ID, get the result in seconds
+- **Official record** — verified against the WORKSHOP Certificates sheet
+- **Safe route** — browser talks to the Vercel API, never directly to Apps Script
+- **Shareable links** — every certificate has its own verification URL
+
 ## Screenshots
 
 <div align="center">
@@ -24,6 +32,7 @@ Enter the ID printed on a workshop certificate to confirm it was really issued. 
 | Phone |
 | :---: |
 | <img src=".github/assets/screenshot-phone.jpg" alt="Certificate Verification phone screenshot" width="300" /> |
+
 
 
 </div>
