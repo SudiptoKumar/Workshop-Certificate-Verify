@@ -25,6 +25,7 @@ Enter the ID printed on a workshop certificate to confirm it was really issued. 
 | :---: |
 | <img src=".github/assets/screenshot-phone.jpg" alt="Certificate Verification phone screenshot" width="300" /> |
 
+
 </div>
 
 ## Current Apps Script backend
@@ -192,11 +193,10 @@ https://financeclubpstu.vercel.app/verify
 
 ## Tech stack
 
-| Layer | Technology |
-| --- | --- |
-| Frontend | Static verification page on Vercel |
-| API | Vercel serverless verify-api |
-| Backend | Google Apps Script + WORKSHOP Certificates sheet |
+- **Frontend** — Static verification page on Vercel
+- **API** — Vercel serverless verify-api
+- **Backend** — Google Apps Script + WORKSHOP Certificates sheet
+
 
 ## Author
 
